@@ -1,0 +1,85 @@
+:root {
+  --black:   #0a0808;
+  --white: #ffffff;
+  --blue: #175e8d;
+  --glowingblue: #1f9bee;
+}
+
+* {box-sizing: border-box;}
+
+html, body { margin: 0; padding: 0; scrollbar-width: none;}
+
+/* our givens */
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: Tahoma, Verdana, sans-serif;
+}
+header {
+  font-family: 'Times New Roman', serif;
+  padding: 30px;
+  text-align: center;
+  scrollbar-width: none;
+  text-shadow: 0 0 3px var(--glowingblue);
+}
+main {
+  padding: 30px;
+  text-align: center;
+}
+footer {
+  padding: 30px;
+  text-align: center;
+}
+nav {
+  letter-spacing: 0.18em;
+  padding: 0px 30px;
+  text-align: center;
+}
+
+a {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+.nav a {
+  margin: 0 6px; 
+}
+
+a:hover,a:focus {
+  color:#000;
+  background: var(--blue);
+  text-decoration: none;
+  outline: 0;
+}
+
+/* profile picture */
+.pfp {
+  width: auto;
+  position: relative;
+  text-align: center;
+  overflow: hidden;
+}
+
+.pfp img {
+  width: 25%;
+  height: 25%;
+  border: 4px solid var(--black);
+}
+
+/* we put these in the column */
+.boxContainer {
+  background: var(--black);
+  border: 4px solid var(--blue);
+  margin: 18px 0;
+  padding: 18px 20px 14px;
+}
+
+/* page contents fit into a tumblr type shit */
+.col {
+  width: 100%;
+  max-width: 620px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  margin-left: auto;
+  margin-right: auto;
+}
